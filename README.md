@@ -3,8 +3,9 @@
 # Banking Web Automation Framework
 ### UI and REST API test automation for a banking application, with Playwright for Java
 
-<p>
-<img src="https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" /> <img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" /> <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+<p align="center">
+<img src="https://img.shields.io/badge/Java-17-F9B7D6?style=for-the-badge&labelColor=B8A4E3&logo=openjdk&logoColor=5B4688" /> <img src="https://img.shields.io/badge/Playwright-ADBEF7?style=for-the-badge&logo=playwright&logoColor=5B4688" /> <img src="https://img.shields.io/badge/JUnit%205-A8DDF0?style=for-the-badge&logo=junit5&logoColor=5B4688" /> <img src="https://img.shields.io/badge/Maven-FBE3A9?style=for-the-badge&logo=apachemaven&logoColor=5B4688" />
+</p>
 <br>
 <img src="https://img.shields.io/badge/Allure-FF6C37?style=for-the-badge" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
