@@ -5,9 +5,8 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Java-17-F9B7D6?style=for-the-badge&labelColor=B8A4E3&logo=openjdk&logoColor=5B4688" /> <img src="https://img.shields.io/badge/Playwright-ADBEF7?style=for-the-badge&logo=playwright&logoColor=5B4688" /> <img src="https://img.shields.io/badge/JUnit%205-A8DDF0?style=for-the-badge&logo=junit5&logoColor=5B4688" /> <img src="https://img.shields.io/badge/Maven-FBE3A9?style=for-the-badge&logo=apachemaven&logoColor=5B4688" />
-</p>
 <br>
-<img src="https://img.shields.io/badge/Allure-FF6C37?style=for-the-badge" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Allure-F9C6B6?style=for-the-badge" /> <img src="https://img.shields.io/badge/GitHub%20Actions-D4B8F5?style=for-the-badge&logo=githubactions&logoColor=5B4688" />
 </p>
 
 </div>
